@@ -173,9 +173,15 @@ body {
 .nav-link:hover::after {
     width: 100%;
 }
-
+.bannerimg {
+    height: 490px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
 .nav-cta {
-    background: linear-gradient(45deg, var(--goat-gold), var(--bright-gold));
+    background: linear-gradient(45deg, var(--goat-gold), #e7deff);
     color: var(--dark-bg);
     padding: 0.75rem 2rem;
     border-radius: 0;
@@ -571,7 +577,7 @@ body {
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    background: linear-gradient(45deg, var(--goat-brown), var(--goat-gold));
+    background: linear-gradient(45deg, #8890da, #ee75e8);
     color: var(--text-bright);
     border: 2px solid var(--goat-brown);
     padding: 0.75rem 1.5rem;
