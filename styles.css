@@ -56,12 +56,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: 
-        radial-gradient(circle at 20% 80%, rgba(212, 175, 55, 0.15) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
-        radial-gradient(circle at 40% 40%, rgba(139, 69, 19, 0.08) 0%, transparent 50%),
-        linear-gradient(45deg, var(--darker-bg) 25%, transparent 25%),
-        linear-gradient(-45deg, var(--darker-bg) 25%, transparent 25%);
+    background-color: #120694;
     background-size: 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px;
     animation: bg-pulse 8s ease-in-out infinite;
     z-index: -2;
@@ -237,7 +232,7 @@ body {
 
 .badge {
     display: inline-block;
-    background: linear-gradient(45deg, var(--goat-gold), var(--bright-gold));
+    background: linear-gradient(45deg, #fdedc4, #9df2ff);
     color: var(--dark-bg);
     padding: 0.75rem 1.5rem;
     border-radius: 0;
@@ -294,7 +289,7 @@ body {
 }
 
 .highlight {
-    background: linear-gradient(45deg, var(--goat-gold), var(--bright-gold), var(--light-brown));
+    background: linear-gradient(45deg, #6fadeb, var(--bright-gold), var(--light-brown));
     background-size: 300% 300%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -387,7 +382,7 @@ body {
 }
 
 .btn-primary {
-    background: linear-gradient(45deg, var(--goat-gold), var(--bright-gold));
+    background: linear-gradient(45deg, var(--goat-gold), #e7deff);
     color: var(--dark-bg);
     box-shadow: var(--box-glow);
     border: 2px solid var(--goat-gold);
@@ -504,9 +499,9 @@ body {
 
 /* DEGEN CONTRACT BAR */
 .contract-bar {
-    background: var(--card-bg);
+    background: rgb(4 21 50);
     border-top: 2px solid var(--goat-gold);
-    border-bottom: 2px solid var(--bright-gold);
+    border-bottom: 2px solid #17efff;
     padding: 2rem 0;
     margin-top: 4rem;
     position: relative;
@@ -659,7 +654,7 @@ section {
 
 /* CHAOTIC ABOUT SECTION */
 .about {
-    background: var(--darker-bg);
+    background: #101430;
     position: relative;
     overflow: hidden;
 }
@@ -693,7 +688,7 @@ section {
     grid-template-columns: auto 1fr auto;
     gap: 2rem;
     align-items: center;
-    background: var(--card-bg);
+    background: #000000;
     padding: 2.5rem;
     border-radius: 0;
     border-left: 4px solid var(--goat-gold);
@@ -752,7 +747,7 @@ section {
     font-family: 'JetBrains Mono', monospace;
     font-size: 1.5rem;
     font-weight: 800;
-    color: var(--bright-gold);
+    color: #f1dd8c;
     margin-bottom: 0.5rem;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -771,7 +766,7 @@ section {
 
 /* DEGEN TOKENOMICS */
 .tokenomics {
-    background: var(--dark-bg);
+    background:#27162f;
     position: relative;
 }
 
@@ -825,7 +820,7 @@ section {
     left: -2px;
     right: -2px;
     bottom: -2px;
-    background: linear-gradient(45deg, #453b4a, #0f0e0c, #733c06, var(--goat-brown));
+    background: linear-gradient(45deg, #453b4a, #0f0e0c, #01052f, #1d0d3c);
     background-size: 300% 300%;
     z-index: -1;
     animation: border-flow 4s ease infinite;
@@ -866,6 +861,8 @@ section {
     margin-bottom: 1rem;
 }
 
+
+
 .card-header h3 {
     font-family: 'JetBrains Mono', monospace;
     font-weight: 800;
@@ -904,7 +901,7 @@ section {
     font-family: 'JetBrains Mono', monospace;
     font-size: 1.5rem;
     font-weight: 700;
-   color: #059615;
+   color: #8ced92;
     margin-top: auto;
     text-shadow: 0 0 15px #075d15;
     animation: live-flicker 1.5s infinite;
@@ -1043,9 +1040,9 @@ section {
 
 .timeline-content {
     background: var(--card-bg);
-    padding: 2rem;
+    padding: 1.7rem;
     border-radius: 0;
-    width: calc(50% - 40px);
+    width: calc(50% - 10px);
     box-shadow: var(--box-glow);
     border: 2px solid var(--light-brown);
     position: relative;
@@ -1080,8 +1077,9 @@ section {
 
 .timeline-content p {
     color: var(--text-bright);
-    margin-bottom: 1rem;
-    font-weight: 500;
+    margin-bottom: 0.5rem;
+    font-weight: 400;
+    padding-left: 10px;
 }
 
 .timeline-status {
@@ -1109,6 +1107,7 @@ section {
     border-color: var(--light-brown);
     box-shadow: 0 0 15px rgba(205, 133, 63, 0.6);
     animation: status-flicker 1s infinite;
+    margin-top: 10px;
 }
 
 @keyframes status-flicker {
