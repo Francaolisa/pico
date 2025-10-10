@@ -49,6 +49,43 @@ body {
     100% { transform: translateX(-2px); }
 }
 
+/* @media (max-width: 400px) {
+  img.hero-img{
+    width: 400px;
+    max-width: 420px;
+    height:auto;
+  }
+  } */
+@media (max-width: 100%) {
+ .bannerimg img{
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    background-size: cover;
+  }
+  }
+
+  /* .hero-img {
+    margin-right: -70px;
+    height: 900px;
+} */
+
+ .hero-img img{
+    overflow-x: hidden;
+    width:390px;
+    height:700px;
+    margin-top:30px;}
+
+ .bannerimg img{
+    width:1540px;
+    height:450px;
+    margin:0;
+    height:500px;
+    background-size: cover;
+    background-position: center;
+    max-width: 100%;
+}
 /* DEGEN GOAT BACKGROUND */
 #mountain-bg {
     position: fixed;
