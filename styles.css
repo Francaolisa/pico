@@ -56,7 +56,7 @@ body {
     height:auto;
   }
   } */
-@media (max-width: 100%) {
+@media (max-width: 768px) {
  .bannerimg img{
     overflow-x: hidden;
     width: 100%;
@@ -288,6 +288,7 @@ body {
     border: 2px solid var(--goat-gold);
     animation: badge-pulse 2s infinite;
     transform: rotate(-2deg);
+    margin-top: 20px;
 }
 
 @keyframes badge-pulse {
